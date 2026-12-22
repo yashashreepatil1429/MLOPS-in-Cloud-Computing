@@ -64,11 +64,17 @@ Deep Learning (DL) is a subset of Machine Learning that uses artificial neural n
 A function is a reusable block of code that performs a specific task. It can accept parameters and return a result.
 
 ```python
-def greet(name):
-    return f"Hello, {name}"
+def add_two_numbers(a, b):
+    return a + b
 
+result = add_two_numbers(10, 20)
+print(result)
+```
 
-print(greet("Aarav"))
+Output:
+
+```text
+30
 ```
 
 ### Lists
@@ -76,8 +82,14 @@ print(greet("Aarav"))
 A list is an ordered, mutable collection of values. It can store items of the same or different types.
 
 ```python
-fruits = ["apple", "banana", "mango"]
-print(fruits)
+a = [10, 20, 30, 40, 50]
+print(a)
+```
+
+Output:
+
+```text
+[10,20,30,40,50]
 ```
 
 ### Dictionaries
@@ -86,32 +98,15 @@ A dictionary stores data as key-value pairs. It is useful for representing struc
 
 ```python
 student = {
-    "name": "Aarav",
+    "name": "Ram",
     "age": 21,
 }
-print(student)
+print(student["name"])
 ```
 
-## Simple Python Program
+Output:
 
-This program uses a function, list, and dictionary to calculate and store a student's average score:
-
-```python
-def calculate_average(scores):
-    return sum(scores) / len(scores)
-
-
-student = {
-    "name": "Aarav",
-    "scores": [80, 90, 75, 95],
-}
-
-average = calculate_average(student["scores"])
-student["average"] = average
-
-print(f"Student: {student['name']}")
-print(f"Average: {average}")
-# Output:
-# Student: Aarav
-# Average: 85.0
+```text
+Ram
 ```
+
